@@ -2,7 +2,7 @@
   "schema": "1.2",
   "type": "whmcs-addons",
   "name": "sso",
-  "license": "proprietary",
+  "license": "MIT",
   "category": "signin",
   "description": {
     "name": "Single Sign-On (SSO) for WHMCS",
