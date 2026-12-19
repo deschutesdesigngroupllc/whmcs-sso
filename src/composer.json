@@ -1,6 +1,7 @@
 {
   "name": "deschutesdesigngroupllc/whmcs-sso",
   "description": "A plug and play Single Sign-On (SSO) addon for WHMCS.",
+  "license": "MIT",
   "keywords": [
     "whmcs",
     "sso",
